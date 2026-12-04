@@ -45,6 +45,8 @@ The order it suggests:
 
 This is the subject of my **MATH 244 Linear Algebra** course. My notes, slides, quizzes and old homework are in the [MATH244 repository](https://github.com/PYTHON01100100/MATH244-Linear-Algebra-_44_KSU).
 
+If you read Arabic and want to try these ideas hands-on, [ADEM Math: الجبر الخطي](https://adem-math.vercel.app/) explains the basics of linear algebra interactively, with examples and exercises you can try yourself.
+
 ## 2. Calculus
 
 Training a neural network means minimizing a loss function, and calculus is how we do it. (Common activations like ReLU have a corner at zero where the derivative is not defined. Frameworks simply use the derivative from one side there, so training still works.)
