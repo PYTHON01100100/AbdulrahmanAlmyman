@@ -11,7 +11,7 @@ math-for-machine-learning:
   type: "blog"
 ---
 
-Publish date: `2024-09-01` · Last updated: `2026-11-20`
+Publish date: `2024-09-01` · Last updated: `2026-12-04`
 
 # The Math Behind Machine Learning: My Roadmap from KSU Courses
 
@@ -118,6 +118,7 @@ You don't need all of these. For each area, begin with the **start here** resour
 - **More applied:** [Stanford ENGR108: Introduction to Applied Linear Algebra](https://www.youtube.com/playlist?list=PLoROMvodv4rMz-WbFQtNUsUElIh2cPmN9): vectors, matrices and least squares.
 - **Deeper, more proof-based:** *Linear Algebra Done Right* by Sheldon Axler *(roadmap)*.
 - **In Arabic, with Python:** [الجبر الخطي في التعلم الآلي](https://www.youtube.com/playlist?list=PL-2-nnWlNR_B4stbIh70Ldee3SGPB2mrg) (Linear Algebra in Machine Learning) by Riyadh Haitham, or [الجبر الخطي Linear Algebra](https://www.youtube.com/playlist?list=PL2jXoCmw1KK0uwF74vMx-w6hITlrMHeVD) by Rasool Hasan.
+- **In Arabic, interactive:** [ADEM Math: الجبر الخطي](https://adem-math.vercel.app/), an interactive website by Adem Guedri that explains the basics of linear algebra with examples and exercises you can try yourself ([announced on X](https://x.com/adem_guedri_/status/2128534558899655050)).
 
 **Calculus**
 
@@ -172,6 +173,7 @@ University math courses can feel disconnected while you take them. Seen through 
 - [الجبر الخطي في التعلم الآلي](https://www.youtube.com/playlist?list=PL-2-nnWlNR_B4stbIh70Ldee3SGPB2mrg) (Linear Algebra in Machine Learning) by Riyadh Haitham: in Arabic, with Python
 - [الجبر الخطي Linear Algebra](https://www.youtube.com/playlist?list=PL2jXoCmw1KK0uwF74vMx-w6hITlrMHeVD) by Rasool Hasan: in Arabic, with Python
 - [Khan Academy](https://www.youtube.com/@khanacademy) on YouTube
+- [ADEM Math: الجبر الخطي](https://adem-math.vercel.app/) by Adem Guedri: interactive linear algebra in Arabic
 
 Optional: more full lecture courses, if you want to go further:
 
