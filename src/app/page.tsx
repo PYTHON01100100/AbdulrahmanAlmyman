@@ -70,6 +70,7 @@ const certsData: Certification[] = [
 
 // Rolling micro-updates. Any order: they are sorted newest first on render.
 const dataLogs: DataLog[] = [
+  { timestamp: "2026.12.05_00:00", text: "Project Log: Oddah deployed. Inspired by Jellykit, a toolkit of free browser tools that never upload your files. Version rebuilt for Arabic-speaking units: Arabic-first, right-to-left interface, all processing kept local. Privacy protocol: ENFORCED.", href: "https://python01100100.github.io/oddah/" },
   { timestamp: "2026.11.25_23:11", text: "Game Log: The Legend of Zelda: Ocarina of Time — Journey completed. Unexpected post-game emptiness detected after leaving a vivid, living world behind. Every melody played on the Ocarina left a lasting emotional imprint. Link's quiet path felt deeply personal. Archive sealed." },
   { timestamp: "2026.11.18_00:00", text: "SCHEDULED: Grand Theft Auto VI. Unit deploying into the Vice City virtual zone. Neon grid and coastal sectors queued for reconnaissance. Glory to mankind." },
   { timestamp: "2026.11.15_00:00", text: "Game Log: The Legend of Zelda: Ocarina of Time, PC recompilation via Longshot, now running natively on this unit. Hyrule data recompiled and reconstructed in high resolution. Temporal anomaly confirmed: same quest, new hardware." },
@@ -122,6 +123,7 @@ const archiveRepos: ExternalRepo[] = [
   { name: "a1s", href: "https://github.com/PYTHON01100100/a1s" },
   { name: "BucketOps", href: "https://github.com/PYTHON01100100/BucketOps" },
   { name: "ec2s", href: "https://github.com/PYTHON01100100/ec2s" },
+  { name: "Oddah", href: "https://python01100100.github.io/oddah/" },
   { name: "PodFit", href: "https://github.com/PYTHON01100100/PodFit" },
 ];
 
