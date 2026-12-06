@@ -123,7 +123,7 @@ const archiveRepos: ExternalRepo[] = [
   { name: "a1s", href: "https://github.com/PYTHON01100100/a1s" },
   { name: "BucketOps", href: "https://github.com/PYTHON01100100/BucketOps" },
   { name: "ec2s", href: "https://github.com/PYTHON01100100/ec2s" },
-  { name: "Oddah", href: "https://python01100100.github.io/oddah/" },
+  { name: "Oddah", href: "https://python01100100.github.io/oddah/", label: "app" },
   { name: "PodFit", href: "https://github.com/PYTHON01100100/PodFit" },
 ];
 

@@ -4,6 +4,7 @@ import { CaseStudy } from "../types";
 export interface ExternalRepo {
   name: string;
   href: string;
+  label?: string; // shown on the right, defaults to "github"
 }
 
 interface ArchiveListProps {
@@ -43,7 +44,7 @@ export default function ArchiveList({ projects, repos = [] }: ArchiveListProps) 
               <span className="text-terminal-comment shrink-0">lrwxr-xr-x</span>
               <span className="truncate">{repo.name}/</span>
               <span className="ml-auto shrink-0 text-terminal-comment">
-                github ↗
+                {repo.label ?? "github"} ↗
               </span>
             </a>
           </li>
