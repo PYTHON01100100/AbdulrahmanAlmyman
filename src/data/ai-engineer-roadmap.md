@@ -11,7 +11,7 @@ ai-engineer-roadmap:
   type: "blog"
 ---
 
-Publish date: `2024-11-01` · Last updated: `2026-11-20`
+Publish date: `2024-11-01` · Last updated: `2026-12-15`
 
 # The AI Engineer Roadmap: From Zero to Advanced
 
@@ -82,6 +82,7 @@ Deep learning is one part of machine learning. Learn the basics first: what a mo
 - [Google for Developers: Machine Learning](https://developers.google.com/machine-learning): free courses from Google. The **foundational courses** cover machine learning fundamentals and core concepts, and Google recommends taking them in order. Start here.
 - [CSC 462 Machine Learning (KSU)](https://github.com/PYTHON01100100/CSC462_Machine_Learning_KSU_46): my repository from the machine learning course at King Saud University.
 - [A Roadmap to Learn AI in 2025](https://medium.com/bitgrit-data-science-publication/a-roadmap-to-learn-ai-in-2024-cc30c6aa6e16): another roadmap on Medium (bitgrit Data Science Publication). Read it to compare paths and fill any gaps.
+- [ML LAB](https://learn-ml-with-aseel.netlify.app/) by Aseel Melebari: interactive simulations of classic algorithms that run in your browser, such as linear and logistic regression, KNN, decision trees, random forests, SVMs, Naive Bayes, K-means and PCA, in Arabic and English. Use it to see what an algorithm does before you code it.
 
 **Practice with the framework: scikit-learn.**
 
@@ -183,6 +184,7 @@ If Arabic is your first language, these resources explain the same ideas in Arab
 - [Namaa NLP course](https://www.namaa.space/course) (دورة نماء في معالجة اللغة الطبيعية): a course in Arabic on natural language processing. Take it alongside Stage 3 and Stage 4.
 - [The Annotated Transformer, English–Arabic version](https://huggingface.co/spaces/Omartificial-Intelligence-Space/The-Annotated-Transformer-En-Ar-Version): the transformer explained line by line with its code, in Arabic and English. Use it in Stage 3, next to Transformer Explainer.
 - [LLM Glossary](https://huggingface.co/spaces/Omartificial-Intelligence-Space/llm-glossary): how a language model learns, one term at a time, in Arabic and English. Keep it open in Stage 4 whenever a new term appears.
+- [ML LAB](https://learn-ml-with-aseel.netlify.app/) by Aseel Melebari: interactive machine learning simulations in Arabic and English. Use it in Stage 1.
 
 ## My advice
 
@@ -202,6 +204,7 @@ The full path is long, but you don't have to walk all of it at once. Start with 
 - [Google for Developers: Machine Learning](https://developers.google.com/machine-learning): foundational courses, taken in order
 - [scikit-learn: Getting Started](https://scikit-learn.org/stable/getting_started.html)
 - [CSC 462 Machine Learning (KSU)](https://github.com/PYTHON01100100/CSC462_Machine_Learning_KSU_46): my course repository
+- [ML LAB](https://learn-ml-with-aseel.netlify.app/) by Aseel Melebari: interactive machine learning simulations in Arabic and English
 - [A Roadmap to Learn AI in 2025](https://medium.com/bitgrit-data-science-publication/a-roadmap-to-learn-ai-in-2024-cc30c6aa6e16) on Medium
 - [But what is a neural network?](https://youtu.be/aircAruvnKk) by 3Blue1Brown
 - [MIT 6.S191: Introduction to Deep Learning](https://youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI)
