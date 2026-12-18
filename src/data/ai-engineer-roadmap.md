@@ -11,7 +11,7 @@ ai-engineer-roadmap:
   type: "blog"
 ---
 
-Publish date: `2024-11-01` · Last updated: `2026-12-15`
+Publish date: `2024-11-01` · Last updated: `2026-12-19`
 
 # The AI Engineer Roadmap: From Zero to Advanced
 
@@ -45,6 +45,7 @@ What I have seen in the market, as personal observations and not statistics:
 
 - **Many roles build on existing models.** Most AI job posts I see are about applying, integrating and deploying models, not about training foundation models from scratch.
 - **Engineering skills matter in interviews.** Software engineering, Linux, Docker and API skills, together with solid LLM knowledge, often count as much as theory.
+- **Prepare for AI interviews.** [LLM Dojo](https://llmdojo.dev/) is a free site for AI and ML engineering interview prep: hundreds of interview questions with model answers for junior, mid and senior levels, short lessons, and labs that run in your browser. Use it when you start applying, to find the gaps in what you know.
 - **Build one project for your track.** For example: an evaluated RAG or agent app for Applied AI, a fine-tuned domain model for ML engineering, or a vLLM deployment for infrastructure.
 
 ## The roadmap at a glance
@@ -231,3 +232,4 @@ The full path is long, but you don't have to walk all of it at once. Start with 
 - [The Annotated Transformer, English–Arabic version](https://huggingface.co/spaces/Omartificial-Intelligence-Space/The-Annotated-Transformer-En-Ar-Version) on Hugging Face Spaces
 - [LLM Glossary](https://huggingface.co/spaces/Omartificial-Intelligence-Space/llm-glossary) on Hugging Face Spaces: LLM terms in Arabic and English
 - [How to read research papers, in 5 minutes](https://masonjwang.com/writing/reading-research) by Mason Wang
+- [LLM Dojo](https://llmdojo.dev/): free AI engineering course and interview prep, with interview questions and model answers
