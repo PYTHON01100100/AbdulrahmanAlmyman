@@ -82,7 +82,6 @@ Deep learning is one part of machine learning. Learn the basics first: what a mo
 
 - [Google for Developers: Machine Learning](https://developers.google.com/machine-learning): free courses from Google. The **foundational courses** cover machine learning fundamentals and core concepts, and Google recommends taking them in order. Start here.
 - [CSC 462 Machine Learning (KSU)](https://github.com/PYTHON01100100/CSC462_Machine_Learning_KSU_46): my repository from the machine learning course at King Saud University.
-- [A Roadmap to Learn AI in 2025](https://medium.com/bitgrit-data-science-publication/a-roadmap-to-learn-ai-in-2024-cc30c6aa6e16): another roadmap on Medium (bitgrit Data Science Publication). Read it to compare paths and fill any gaps.
 - [ML LAB](https://learn-ml-with-aseel.netlify.app/) by Aseel Melebari: interactive simulations of classic algorithms that run in your browser, such as linear and logistic regression, KNN, decision trees, random forests, SVMs, Naive Bayes, K-means and PCA, in Arabic and English. Use it to see what an algorithm does before you code it.
 
 **Practice with the framework: scikit-learn.**
