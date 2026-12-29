@@ -11,7 +11,7 @@ ai-engineer-roadmap:
   type: "blog"
 ---
 
-Publish date: `2024-11-01` · Last updated: `2026-12-19`
+Publish date: `2024-11-01` · Last updated: `2026-12-29`
 
 # The AI Engineer Roadmap: From Zero to Advanced
 
@@ -181,6 +181,7 @@ AI moves every week. At the advanced level, you learn from papers, not only cour
 
 If Arabic is your first language, these resources explain the same ideas in Arabic. They are a great companion to the stages above:
 
+- [تعلّم الذكاء الاصطناعي من الصفر](https://d0shi-eng.github.io/AI-Learning-From-Scratch/ar/) (Learn AI From Scratch): a free Arabic curriculum for beginners. It starts from zero (installing Python, the terminal, Git and Colab) and goes through Python, the math for AI, data, classic machine learning, neural networks and PyTorch, with a glossary of terms. If you are a beginner, start here, alongside Stage 0 to Stage 2.
 - [Namaa NLP course](https://www.namaa.space/course) (دورة نماء في معالجة اللغة الطبيعية): a course in Arabic on natural language processing. Take it alongside Stage 3 and Stage 4.
 - [The Annotated Transformer, English–Arabic version](https://huggingface.co/spaces/Omartificial-Intelligence-Space/The-Annotated-Transformer-En-Ar-Version): the transformer explained line by line with its code, in Arabic and English. Use it in Stage 3, next to Transformer Explainer.
 - [LLM Glossary](https://huggingface.co/spaces/Omartificial-Intelligence-Space/llm-glossary): how a language model learns, one term at a time, in Arabic and English. Keep it open in Stage 4 whenever a new term appears.
@@ -227,6 +228,7 @@ The full path is long, but you don't have to walk all of it at once. Start with 
 - [Google Cloud Skills Boost paths](https://www.skills.google/paths)
 - [DeepLearning.AI](https://www.deeplearning.ai/): courses on ML, deep learning and generative AI
 - [AI Engineering Roadmap for 2026](https://www.blog.datawithbaraa.com/p/ai-engineering-roadmap-for-2026) by Baraa (Data with Baraa): AI engineering as a builder role, the building blocks from prompts to LLMOps, and project ideas
+- [تعلّم الذكاء الاصطناعي من الصفر](https://d0shi-eng.github.io/AI-Learning-From-Scratch/ar/) (Learn AI From Scratch): a free AI curriculum in Arabic, from zero
 - [Namaa NLP course](https://www.namaa.space/course) (دورة نماء في معالجة اللغة الطبيعية): NLP in Arabic
 - [The Annotated Transformer, English–Arabic version](https://huggingface.co/spaces/Omartificial-Intelligence-Space/The-Annotated-Transformer-En-Ar-Version) on Hugging Face Spaces
 - [LLM Glossary](https://huggingface.co/spaces/Omartificial-Intelligence-Space/llm-glossary) on Hugging Face Spaces: LLM terms in Arabic and English
