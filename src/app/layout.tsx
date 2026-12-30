@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Roboto_Mono } from "next/font/google";
 import ThemeToggle from "@/app/components/ThemeToggle";
-import { GoogleAnalytics } from "@next/third-parties/google";
 
 const SITE_URL = "https://www.abdulrahmanalmyman.dev";
 const SITE_TITLE = "Abdulrahman Almyman | عبدالرحمن الميمان";
@@ -100,7 +99,6 @@ export default function RootLayout({
         />
         {children}
       </body>
-      <GoogleAnalytics gaId="G-CWKB4GRTEB" />
     </html>
   );
 }
