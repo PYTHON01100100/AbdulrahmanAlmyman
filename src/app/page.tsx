@@ -70,6 +70,8 @@ const certsData: Certification[] = [
 
 // Rolling micro-updates. Any order: they are sorted newest first on render.
 const dataLogs: DataLog[] = [
+  // Easter egg: hidden year-in-review article, not listed in InMemory Intel or the sitemap.
+  { timestamp: "2026.12.31_23:59", text: "Unindexed Log: /var/log/year_2026.tar.gz — Status: HIDDEN_NODE.", mount: "/case-study/year-2026" },
   { timestamp: "2026.12.30_16:37", text: "Mission Log: Cisco CCNA 200-301 v1.1 certification. Version retirement detected: 2027.02.02. Deadline locked: exam on or before 2027.02.02, target window the evening of Tuesday, 2027.02.02, remote deployment via OnVUE. Unit now in training mode: networking fundamentals, IP addressing, switching and routing protocols under study. Study data archived in the CCNA repository. Preparation progress: ongoing.", href: "https://github.com/PYTHON01100100/CCNA_Studying" },
   { timestamp: "2026.12.05_00:00", text: "Project Log: Oddah deployed. Inspired by Jellykit, a toolkit of free browser tools that never upload your files. Version rebuilt for Arabic-speaking units: Arabic-first, right-to-left interface, all processing kept local. Privacy protocol: ENFORCED.", href: "https://python01100100.github.io/oddah/" },
   { timestamp: "2026.11.25_23:11", text: "Game Log: The Legend of Zelda: Ocarina of Time — Journey completed. Unexpected post-game emptiness detected after leaving a vivid, living world behind. Every melody played on the Ocarina left a lasting emotional imprint. Link's quiet path felt deeply personal. Archive sealed." },
